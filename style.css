@@ -1,0 +1,401 @@
+
+/* Colores y configuración general */
+
+:root {
+    --azul: #103761;
+    --naranja: #ed851c;
+    --blanco: #ffffff;
+    --fondo: #f0f5fa;
+}
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: var(--fondo);
+    color: var(--azul);
+    line-height: 1.6;
+}
+
+/* Encabezado */
+
+header {
+    background: var(--azul);
+    color: white;
+    padding: 20px 5%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+.marca {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.marca span {
+    font-size: 45px;
+}
+
+.marca h1 {
+    font-size: 23px;
+}
+
+.marca img {
+    width: 80px;
+    border-radius: 10px;
+}
+
+nav {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+nav a:hover {
+    color: var(--naranja);
+}
+
+/* Portada principal */
+
+.portada {
+    background: linear-gradient(135deg, #103761, #2766a1);
+    color: white;
+    text-align: center;
+    padding: 100px 20px;
+}
+
+.portada h2 {
+    font-size: 42px;
+    margin-bottom: 15px;
+}
+
+.portada p {
+    font-size: 19px;
+    margin-bottom: 30px;
+}
+
+/* Botones */
+
+.boton, button {
+    display: inline-block;
+    background: var(--naranja);
+    color: #172b40;
+    padding: 12px 25px;
+    border: none;
+    border-radius: 8px;
+    text-decoration: none;
+    font-size: 15px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.boton:hover, button:hover {
+    background: #ffac50;
+    transform: translateY(-2px);
+}
+
+a:focus-visible, button:focus-visible {
+    outline: 3px solid #e9a33b;
+    outline-offset: 4px;
+}
+
+/* Secciones */
+
+section {
+    padding: 55px 8%;
+    text-align: center;
+}
+
+section h2 {
+    font-size: 32px;
+    margin-bottom: 25px;
+}
+
+/* Tarjetas de servicios */
+
+.servicios {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+    max-width: 1200px;
+    margin: auto;
+}
+
+.tarjeta {
+    background: white;
+    padding: 30px 20px;
+    border-radius: 15px;
+    box-shadow: 0 5px 15px #10376115;
+    border-top: 4px solid var(--naranja);
+    transition: 0.3s;
+}
+
+.tarjeta:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 8px 20px #10376125;
+}
+
+.tarjeta span {
+    font-size: 48px;
+}
+
+.tarjeta h3 {
+    font-size: 22px;
+    margin: 10px 0;
+}
+
+.tarjeta p {
+    color: #536274;
+    margin-bottom: 20px;
+}
+
+/* Sobre nuestro proyecto */
+
+#nosotros {
+    background: white;
+}
+
+#nosotros p {
+    max-width: 800px;
+    margin: auto;
+    font-size: 18px;
+}
+
+/* Asistente virtual */
+
+#asistente {
+    background: #e0ecf8;
+}
+
+#chat {
+    background: white;
+    border-radius: 15px;
+    padding: 20px;
+    max-width: 650px;
+    height: 250px;
+    margin: 20px auto;
+    text-align: left;
+    overflow-y: auto;
+    box-shadow: 0 4px 12px #10376115;
+}
+
+#chat p {
+    background: #e8f0fa;
+    padding: 12px;
+    border-radius: 10px;
+    margin-bottom: 10px;
+    overflow-wrap: anywhere;
+}
+
+#pregunta {
+    width: 100%;
+    max-width: 500px;
+    padding: 13px;
+    border: 1px solid #aab9c8;
+    border-radius: 8px;
+    font-size: 16px;
+    margin-bottom: 10px;
+}
+
+/* Pie de página */
+
+footer {
+    background: var(--azul);
+    color: white;
+    text-align: center;
+    padding: 25px;
+    font-size: 14px;
+}
+
+/* Adaptación para tablets y celulares */
+
+@media (max-width: 850px) {
+    .servicios {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    header {
+        justify-content: center;
+        text-align: center;
+    }
+
+    nav {
+        justify-content: center;
+    }
+}
+
+@media (max-width: 550px) {
+    .servicios {
+        grid-template-columns: 1fr;
+    }
+
+    .portada h2 {
+        font-size: 30px;
+    }
+
+    .portada {
+        padding: 60px 20px;
+    }
+
+    .marca h1 {
+        font-size: 20px;
+    }
+
+    section {
+        padding: 35px 5%;
+    }
+
+    section h2 {
+        font-size: 26px;
+    }
+}
+
+
+
+/* Logo del proyecto */
+
+.marca img {
+    width: 130px;
+    height: auto;
+    border-radius: 10px;
+}
+
+/* Portada con el robot */
+
+.portada {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 50px;
+    padding: 60px 8%;
+}
+
+.portada-texto {
+    flex: 1;
+    text-align: left;
+}
+
+.portada-robot {
+    flex: 1;
+    text-align: center;
+}
+
+.portada-robot img {
+    width: 100%;
+    max-width: 320px;
+    border-radius: 20px;
+    filter: drop-shadow(0 10px 15px #00000040);
+}
+
+/* Adaptación para celulares */
+
+@media (max-width: 768px) {
+    .portada {
+        flex-direction: column;
+        gap: 30px;
+    }
+
+    .portada-texto {
+        text-align: center;
+    }
+
+    .portada-robot img {
+        max-width: 230px;
+    }
+}
+
+/* Ventanas informativas de los servicios */
+
+#ventanaServicio {
+    width: 90%;
+    max-width: 650px;
+    max-height: 85vh;
+    margin: auto;
+    padding: 0;
+    border: none;
+    border-radius: 20px;
+    background: white;
+    color: #12385b;
+    box-shadow: 0 15px 40px #00000050;
+    overflow-y: auto;
+}
+
+#ventanaServicio::backdrop {
+    background: rgba(0, 0, 0, 0.65);
+}
+
+.ventana-encabezado {
+    background: #12385b;
+    color: white;
+    padding: 25px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.ventana-encabezado h2 {
+    margin: 0;
+    font-size: 26px;
+}
+
+.ventana-encabezado button {
+    background: transparent;
+    color: white;
+    border: none;
+    font-size: 25px;
+    cursor: pointer;
+}
+
+.ventana-contenido {
+    padding: 30px;
+    text-align: left;
+    line-height: 1.7;
+}
+
+.ventana-contenido h3 {
+    color: #12385b;
+    margin: 20px 0 10px;
+}
+
+.ventana-contenido ul {
+    padding-left: 25px;
+    margin-bottom: 20px;
+}
+
+.ventana-contenido li {
+    margin-bottom: 8px;
+}
+
+.ventana-contenido button,
+.ventana-contenido .boton {
+    display: inline-block;
+    background: #f28c18;
+    color: #12385b;
+    padding: 12px 20px;
+    margin: 15px 5px 0 0;
+    border: none;
+    border-radius: 8px;
+    font-weight: bold;
+    text-decoration: none;
+    cursor: pointer;
+}
+
